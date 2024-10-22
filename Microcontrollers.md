@@ -49,7 +49,7 @@ main:
 iloop:
 	ldi	r18, 0x3F 
 	ldi	r19, 0x0D
-	ldi	r24, 0x01
+	ldi	r24, 0x03
 delay:
 	subi	r18, 0x01
 	sbci	r19, 0x00
