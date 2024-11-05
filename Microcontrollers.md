@@ -2,6 +2,8 @@
 
 # Programming
 
+## Atmega8
+
 ```c
 #include <avr/io.h>
 #include <util/delay.h>
@@ -21,14 +23,14 @@ int main(void)
 }
 ```
 
-## Compilation
+### Compilation
 
 
 ```console
 term@alg$ avr-gcc -mmcu=atmega8 -Wall -Os -o blink.elf blink.c -DF_CPU=1000000UL
 ```
 
-## Loading
+### Loading
 
 ```console
 term@alg$ avr-objcopy -j .text -j .data -O ihex blink.elf blink.hex
@@ -38,7 +40,7 @@ term@alg$ avr-objcopy -j .text -j .data -O ihex blink.elf blink.hex
 term@alg$ avrdude -c usbtiny -p m8 -e -U flash:w:blink.hex
 ```
 
-## C vs Assembly
+### C vs Assembly
 
 ```asm
 .global main
