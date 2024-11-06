@@ -62,3 +62,15 @@ delay:
 	out	0x18, r24
 	rjmp	iloop
 ```
+
+## Raspberry Pi Pico
+
+### Compilation
+
+### Loading
+
+## PIC16F877A
+
+### Compilation
+
+### Loading
